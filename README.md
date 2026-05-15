@@ -10,7 +10,7 @@ all the code was written by AI
 
 ## Installation
 1. Copy index.php to /var/www/html/
-2. Grant permissions: `sudo chmod 777 /var/www/html`
+2. Grant permissions: `sudo chmod 755 (or 644) /var/www/html`
 3. Open in a browser: http://ip-orangepi (without permissions, errors will occur)
 
 ## Requirements
